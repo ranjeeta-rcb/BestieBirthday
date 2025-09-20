@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Bestie</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- First Page: Gift Box -->
+  <div id="start-screen">
+    <img id="giftBox"
+         src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4N_qVOO0a6JeeDJERhVOfSfMmGYhnM-9GKQ&s"
+         alt="Gift Box" class="gift">
+  </div>
+
+  <!-- Second Page: Name Input -->
+  <div id="name-screen" class="hidden">
+    <div class="card">
+      <p class="question">💖 What’s your beautiful name?</p>
+      <input type="text" id="nameInput" placeholder="Type your name...">
+      <br>
+      <button id="okBtn">Ok ✅</button>
+    </div>
+  </div>
+
+  <!-- Third Page: Birthday GIF and Box -->
+  <div id="birthday-screen" class="hidden">
+    <div class="gif-container"></div>
+    <div class="brown-box">
+      <p id="birthdayMessage"></p>
+    </div>
+  </div>
+
+  <!-- FINAL SCREEN -->
+  <div id="final-screen" class="hidden">
+    <div class="white-box">
+      <img src="https://gifdb.com/images/high/bubu-received-flowers-from-dudu-n4gkl2zhjxi7qwnm.gif"
+           alt="Birthday Gif" class="final-gif">
+      <p id="finalMessage">Always keep smiling, you deserve all the happiness 💖</p>
+      <button id="yesBtn" class="blue-btn">Yes, I’m Happy 🎉</button>
+      <button id="noBtn" class="red-btn">No, I want Cake 🍰</button>
+    </div>
+  </div>
+
+  <!-- SURPRISE SCREEN -->
+  <div id="surprise-screen" class="hidden">
+    <div class="white-box">
+      <div class="loader" aria-hidden="true"></div>
+      <p class="yah-text">Yah!</p>
+      <p class="surprise-text">And here comes another surprise for you</p>
+      <button id="surpriseOkBtn" class="blue-btn">OK ✅</button>
+    </div>
+  </div>
+
+  <!-- PHOTO SLIDESHOW -->
+  <div id="photo-slideshow" class="hidden">
+    <div class="slideshow-container">
+      <img src="images/img1.png" class="slide active">
+      <img src="images/img2.png" class="slide">
+      <img src="images/img3.png" class="slide">
+      <img src="images/img4.png" class="slide">
+      <img src="images/img5.jpeg" class="slide">
+      <img src="images/img6.jpeg" class="slide">
+      <img src="images/img7.jpeg" class="slide">
+      <img src="images/img8.jpeg" class="slide">
+       <img src="images/img9.jpg" class="slide">
+      <img src="images/img10.jpg" class="slide">
+        <img src="images/img11.jpg" class="slide">
+        <img src="images/final.jpg" class="slide">
+    </div>
+  </div>
+
+  <!-- FINAL COLLAPSED IMAGE -->
+  <div id="final-photo" class="hidden">
+    <img src="images/final.jpg" alt="Final Pic" class="final-collapsed-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

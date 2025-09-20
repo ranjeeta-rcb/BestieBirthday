@@ -1,0 +1,300 @@
+/* Full-page background */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwrKgPUhXIekCapKv5h6GT2-kj6YSAYGri2A&s')
+              no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Hide until shown */
+.hidden { display: none; }
+
+/* Gift Box Styling */
+.gift {
+  width: 150px;
+  cursor: pointer;
+  animation: bounce 1s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Zoom animation */
+.zoom { animation: zoomIn 1s forwards; }
+
+@keyframes zoomIn {
+  from { transform: scale(1); }
+  to { transform: scale(5); opacity: 0; }
+}
+
+/* Card */
+.card {
+  background: rgba(255,255,255,0.95);
+  padding: 20px 28px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.18);
+}
+
+.card .question {
+  font-size: 1.15em;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card input {
+  padding: 10px;
+  font-size: 1em;
+  border: 2px solid #ff4da6;
+  border-radius: 10px;
+  outline: none;
+  width: 82%;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#okBtn {
+  padding: 10px 24px;
+  border-radius: 10px;
+  background: #ff4da6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#okBtn:hover { transform: scale(1.03); }
+
+/* GIF Container */
+.gif-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.birthday-gif {
+  width: 200px;
+  border-radius: 14px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Brown Box (slideshow message) */
+.brown-box {
+  background-color: #8B4513;
+  color: white;
+  padding: 18px;
+  width: 70%;
+  margin: 0 auto;
+  border-radius: 12px;
+  font-size: 1.1em;
+  text-align: center;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.2);
+}
+
+/* White Box Section used for final & surprise */
+.white-box {
+  background: #fff;
+  padding: 22px;
+  border-radius: 18px;
+  text-align: center;
+  width: 86%;
+  max-width: 420px;
+  margin: 0 auto;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+}
+
+.final-gif {
+  width: 180px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+#finalMessage {
+  font-size: 1.05em;
+  color: #333;
+  margin: 10px 0 14px;
+}
+
+/* Buttons */
+.blue-btn, .red-btn {
+  display: block;
+  width: 78%;
+  margin: 8px auto;
+  padding: 12px;
+  font-size: 1em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.blue-btn { background: #3498db; color: white; }
+.red-btn  { background: #e74c3c; color: white; }
+
+.blue-btn:hover, .red-btn:hover { transform: scale(1.03); }
+
+/* Loader animation for surprise */
+.loader {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  margin: 8px auto 14px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+.yah-text {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 6px 0;
+}
+.surprise-text {
+  font-size: 1.05em;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+/* Circle container */
+.circle-container {
+  perspective: 1200px;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Circle wrapper */
+.circle {
+  position: relative;
+  width: 500px;
+  height: 400px;
+  transform-style: preserve-3d;
+  animation: rotateCircle 20s linear infinite;
+}
+
+/* Each photo */
+.circle img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  border: 4px solid white;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Rotation animation */
+@keyframes rotateCircle {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+.center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.5);
+  font-size: 3rem;
+  font-weight: bold;
+  color: blue;
+  opacity: 0;
+  transition: all 1.5s ease;
+  z-index: 3000;
+  text-align: center;
+}
+.center-text.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* Final photo collapse style */
+#final-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.final-collapsed-img {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: all 2s ease;
+}
+
+.final-collapsed-img.show {
+  width: 400px;
+  height: auto;
+  opacity: 1;
+}
+
+/* 📱 MOBILE RESPONSIVE FIXES */
+@media (max-width: 600px) {
+  body {
+    background-size: cover;
+    padding: 10px;
+  }
+
+  .gift {
+    width: 100px;
+  }
+
+  .card {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .card input {
+    width: 95%;
+    font-size: 0.9em;
+  }
+
+  .brown-box {
+    width: 90%;
+    font-size: 1em;
+    padding: 12px;
+  }
+
+  .white-box {
+    width: 95%;
+    padding: 16px;
+  }
+
+  .blue-btn, .red-btn {
+    width: 95%;
+    font-size: 0.9em;
+  }
+
+  .circle {
+    width: 280px;
+    height: 280px;
+  }
+
+  .circle img {
+    width: 80px;
+    height: 120px;
+  }
+
+  .center-text {
+    font-size: 1.8rem;
+  }
+
+  .final-collapsed-img.show {
+    width: 250px;
+  }
+}
